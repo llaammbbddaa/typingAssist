@@ -1,0 +1,1 @@
+"""Typing Assist package."""
